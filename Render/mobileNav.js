@@ -1,0 +1,2 @@
+const toggleMenu=()=>document.body.classList.toggle("active");document.querySelectorAll('a[href^="#"]').forEach((link)=>{link.onclick=(e)=>{const target=document.getElementById(link.hash.slice(1));if(target){e.preventDefault();const top=target.getBoundingClientRect().top+window.scrollY-100;window.scrollTo({top,behavior:"smooth"})}
+document.body.classList.remove("active")}})

@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Turn more visitors and trials into paying customers. Workflows and product presentation for early-stage SaaS.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+
+    <title>Rendr | Turn more visitors and trials into paying customers</title>
+
+    <link rel="icon" href="images/render-black_favicon.png" type="image/webp">
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preload" href="fonts/subset-Inter-ExtraLight.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+    <link rel="preload" href="fonts/subset-Inter-Thin.woff2" as="font" type="font/woff2" crossorigin>
+
+    <style>
+        /* ── Font Faces ── */
+        @font-face {
+    font-family: 'Inter';
+    src: url('fonts/subset-Inter-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: optional;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/subset-Inter-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: optional;
+}
+    </style>
+</head>
+
+<body>
+    <!-- DESKTOP HEADER -->
+<header class="site-header">
+  <div class="header-shell">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Home">RENDR</a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/articles/introducing-automations.html">What's New</a>
+      <a href="#cta">Contact</a>
+      </nav>
+
+      <a class="header-cta" href="#form">Get More Customers</a>
+    </div>
+  </div>
+</header>
+
+        <!-- MOBILE HEADER-->
+<header class="mobile-nav-header">
+    <a class="brand" href="#" aria-label="Home">RENDR</a>
+    <button class="nav-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+        <span class="led"></span>
+        <span class="led"></span>
+        <span class="led"></span>
+    </button>
+
+    <nav class="nav-menu">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+            <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+            <li class="nav-item"><a href="articles/introducing-automations.html" class="nav-link">What's New</a></li>
+            <li class="nav-item"><a href="#cta" class="nav-link">Contact</a></li>
+            <li class="nav-item nav-item-cta"><a href="#form" class="nav-link"><span class="bg"></span><span class="text">START</span></a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- MAIN -->
+<main class="site-content">
+
+ <!-- HERO -->
+ <section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-headings">
+            <h1>Turn More SaaS Leads Into Paying Customers</h1>
+            <p>For early-stage SaaS teams of 2–20 people that want more than a website.</p>
+        </div>
+
+        <div class="hero-btns">
+            <a href="#form" class="hero-btn button">
+                <span class="text-default">Get More Customers</span>
+                <span class="text-hover">Takes 30 Seconds</span>
+            </a>
+
+            <a href="#work" class="hero-btn-2">View Work
+                <div class="btn-icon-wrapper">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-tip"></div>
+                </div>
+            </a>
+
+            <div class="trust-badge">4 years working in SaaS</div>
+        </div>
+    </div>
+       
+
+ </section>
+
+        <!-- PROOF -->
+<section class="proof-strip section-bg">
+    <div class="container">
+        <div class="proof-track">
+
+            <div class="proof-pill">100/100 Desktop Scores</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">4 Years In SaaS</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Hand-Coded, No Templates</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Sub-1.5s Load Times</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Sub-100 Mobile Scores</div>
+            <div class="slide-divider"></div>
+
+            <!-- duplicate for seamless loop -->
+            <div class="proof-pill">100/100 Desktop Scores</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">4 Years In SaaS</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Hand-Coded, No Templates</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Sub-1.5s Load Times</div>
+            <div class="slide-divider"></div>
+            <div class="proof-pill">Sub-100 Mobile Scores</div>
+            <div class="slide-divider"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SELECTED WORK -->
+ <section class="work section-bg" id="work">
+    <div class="container">
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">Featured</span>
+                <h2 class="heading">Selected Work</h2>
+                <h3 class="subheading">Built to be fast, match your product, and get more customers.</h3>
+            </div>
+        </div>
+
+        <div class="content">
+
+              <!-- Card 3 (Active) -->
+            <div class="work-card active" data-project="2">
+                <div class="box">
+                    <div class="video-wrapper">
+                        <video class="video-thumb" muted preload="none" playsinline loop autoplay loading="lazy">
+                            <source src="images/strand-project.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <div class="project">
+                        <div class="card-text">
+                            <h4 class="card-heading">Strand</h4>
+                            <p class="card-subheading">DevOps Mapping SaaS</p>
+                        </div>
+                        <a class="project-link" href="https://strand-io.netlify.app/" target="_blank">
+                            <span class="project-link-text">Visit Site
+                                <div class="arch-arrow">
+                                    <div class="a-line"></div>
+                                    <div class="a-tip"></div>
+                                </div>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="work-card next" data-project="1">
+                <div class="box">
+                    <div class="video-wrapper">
+                        <video class="video-thumb" muted preload="none" playsinline loop autoplay loading="lazy">
+                            <source src="images/appixlly-project.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <div class="project">
+                        <div class="card-text">
+                            <h4 class="card-heading">Velocy</h4>
+                            <p class="card-subheading">Project Management SaaS</p>
+                        </div>
+                        <a class="project-link" href="https://velocy.netlify.app/" target="_blank">
+                            <span class="project-link-text">Visit Site
+                                <div class="arch-arrow">
+                                    <div class="a-line"></div>
+                                    <div class="a-tip"></div>
+                                </div>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card prev" data-project="3">
+                <div class="box">
+                    <div class="video-wrapper agentis">
+                        <video class="video-thumb" muted preload="none" playsinline loop autoplay loading="lazy">
+                            <source src="images/agentis-project.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <div class="project">
+                        <div class="card-text">
+                            <h4 class="card-heading">Agentis</h4>
+                            <p class="card-subheading">Agentic AI SaaS</p>
+                        </div>
+                        <a class="project-link" href="https://agentisai.netlify.app/" target="_blank">
+                            <span class="project-link-text">Visit Site
+                                <div class="arch-arrow">
+                                    <div class="a-line"></div>
+                                    <div class="a-tip"></div>
+                                </div>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+          <div class="work-nav">
+                <button class="nav-arrow" aria-label="Previous" id="work-prev">
+                    <svg viewBox="0 0 32 32" fill="none">
+                    <polyline class="process-arrow-trail-2" points="22,6 10,16 22,26"/>
+                    <polyline class="process-arrow-trail-1" points="22,6 10,16 22,26"/>
+                    <polyline class="process-arrow-main"    points="22,6 10,16 22,26"/>
+                    </svg>
+                </button>
+                <button class="nav-arrow" aria-label="Next" id="work-next">
+                    <svg viewBox="0 0 32 32" fill="none">
+                    <polyline class="process-arrow-trail-2" points="10,6 22,16 10,26"/>
+                    <polyline class="process-arrow-trail-1" points="10,6 22,16 10,26"/>
+                    <polyline class="process-arrow-main"    points="10,6 22,16 10,26"/>
+                    </svg>
+                </button>
+                </div>
+    </div>
+</section>
+
+<!-- VALUE PROPOSITION/BENEFITS -->
+<section class="value-proposition section-bg">
+    <div class="section-bracket one"></div>
+    <div class="section-bracket two"></div>
+    <div class="section-bracket three"></div>
+    <div class="section-bracket four"></div>
+    <div class="container">
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">Benefits</span>
+                <h2 class="heading">Gain More Customers</h2>
+                <h3 class="subheading">Why people sign up and stay.</h3>
+            </div>
+        </div>
+
+        <div class="benefits">
+
+            <div class="benefit">
+                <div class="texture"></div>
+                <span class="benefit-numb">Product // 01</span>
+                <div class="benefit-content">
+                    <h3 class="benefit-head">Your Site Is Your Product</h3>
+                    <p class="benefit-sub">A Linear-quality site where signing in feels like you never left.</p>
+                </div>
+            </div>
+
+              <div class="benefit">
+                <div class="texture"></div>
+                  <span class="benefit-numb">Conversion // 02</span>
+                <div class="benefit-content">
+                    <h3 class="benefit-head">Built to Get Paying Customers</h3>
+                    <p class="benefit-sub">Every page leads to one decision, so signing up is the obvious choice.</p>
+                </div>
+            </div>
+
+              <div class="benefit">
+                <div class="texture"></div>
+                  <span class="benefit-numb">Speed // 03</span>
+                <div class="benefit-content">
+                    <h3 class="benefit-head">100/100 PageSpeed Scores</h3>
+                    <p class="benefit-sub">Fast load times keep people on the page instead of leaving annoyed.</p>
+                </div>
+            </div>
+
+             <div class="benefit">
+                <div class="texture"></div>
+                  <span class="benefit-numb">Credibility // 04</span>
+                <div class="benefit-content">
+                    <h3 class="benefit-head">Looks like an Established SaaS</h3>
+                    <p class="benefit-sub">Series A-level quality builds trust on the first visit.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section-bg" id="services">
+    <div class="section-bracket one"></div>
+    <div class="section-bracket two"></div>
+    <div class="section-bracket three"></div>
+    <div class="section-bracket four"></div>
+    <div class="container">
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">SERVICES</span>
+                <h2 class="heading">What You Get</h2>
+                <h3 class="subheading">Branding, a site that matches your product, and workflows for leads and customers.</h3>
+            </div>
+        </div>
+
+        <div class="service-list">
+
+            <div class="service">
+                <div class="texture"></div>
+                <div class="service-content">
+                    <h3 class="service-head">
+                        <span>LEAD/CUSTOMER CONVERSION</span>
+                    </h3>
+                    <p class="service-sub">Workflows for leads, trials, activation, and churn.</p>
+                </div>
+                <div class="service-meta">
+                <div class="serv-numb_icon one"><div></div><div></div><div></div></div>
+                <span class="service-numb">Workflows // 01</span>
+                </div>
+            </div>
+
+              <div class="service">
+                 <div class="texture"></div>
+                  <div class="service-content">
+                      <h3 class="service-head">
+                        <span>Brand</span>
+                        <span>Identity</span>
+                    </h3>
+                      <p class="service-sub">Logo, visual system, message, and voice, and brand guide.</p>
+                    </div>
+                    <div class="service-meta">
+                    <div class="serv-numb_icon two"><div></div><div></div><div></div></div>
+                    <span class="service-numb">IDENTITY // 02</span>
+                    </div>
+            </div>
+
+              <div class="service">
+                 <div class="texture"></div>
+                  <div class="service-content">
+                      <h3 class="service-head">
+                        <span>Product</span>
+                        <span>Website</span>
+                        </h3>
+                      <p class="service-sub">Visuals and interactions that match your product.</p>
+                    </div>
+                    <div class="service-meta">
+                    <div class="serv-numb_icon three"><div></div><div></div><div></div></div>
+                    <span class="service-numb">BUILD // 03 </span>
+                    </div>
+            </div>
+        </div>
+
+  </div>
+</section>  
+
+<!-- PROCESS -->
+<section class="process section-bg" id="process">
+     <div class="section-bracket one"></div>
+    <div class="section-bracket two"></div>
+    <div class="section-bracket three"></div>
+    <div class="section-bracket four"></div>
+    <div class="container">
+        <div class="headings process-headings">
+            <span class="label">PROCESS</span>
+            <h2 class="heading">How It Works</h2>
+            <h3 class="subheading">Four steps to get you live.</h3>
+            <div class="process-nav nav-btns">
+                <button class="process-nav-arrow process-nav-arrow--prev" aria-label="Previous">
+                    <svg viewBox="0 0 32 32" fill="none">
+                    <polyline class="process-arrow-trail-2" points="22,6 10,16 22,26"/>
+                    <polyline class="process-arrow-trail-1" points="22,6 10,16 22,26"/>
+                    <polyline class="process-arrow-main"    points="22,6 10,16 22,26"/>
+                    </svg>
+                </button>
+                <button class="process-nav-arrow process-nav-arrow--next" aria-label="Next">
+                    <svg viewBox="0 0 32 32" fill="none">
+                    <polyline class="process-arrow-trail-2" points="10,6 22,16 10,26"/>
+                    <polyline class="process-arrow-trail-1" points="10,6 22,16 10,26"/>
+                    <polyline class="process-arrow-main"    points="10,6 22,16 10,26"/>
+                    </svg>
+                </button>
+                </div>
+        </div>
+
+        <div class="snap-wrapper">
+            <div class="snap-track">
+
+                <article class="process-card" tabindex="0">
+                    <div class="texture"></div>
+                    <div class="corner-bracket"></div>
+                    <div class="led-light"></div>
+                    <span  class="proces-label">Project Brief</span>
+                    <span class="process-desc">Define your audience, goals, and position.</span>  
+                        <div class="process-content">
+                    <div class="process-step">Step // 01</div>
+                    <div class="process-name">Understand</div>
+                    </div>
+                </article>
+
+                <article class="process-card" tabindex="0">
+                    <div class="texture"></div>
+                     <div class="corner-bracket"></div>
+                    <div class="led-light"></div>
+                    <span  class="proces-label">Sitemap</span>
+                    <span class="process-desc">Your site's structure, flow, and messaging is mapped out.</span>  
+                     <div class="process-content">
+                    <div class="process-step">Step // 02</div>
+                    <div class="process-name">Plan</div>
+                    </div>
+                </article>
+
+                <article class="process-card" tabindex="0">
+                    <div class="texture"></div>
+                     <div class="corner-bracket"></div>
+                    <div class="led-light"></div>
+                    <span  class="proces-label">Site, branding, workflows.</span>
+                    <span class="process-desc">Your site, branding, and workflows are all built.</span>              
+                    <div class="process-content">
+                   <div class="process-step">Step // 03</div>
+                   <div class="process-name">Build</div>
+                   </div> 
+                </article>
+
+                <article class="process-card" tabindex="0">
+                    <div class="texture"></div>
+                     <div class="corner-bracket"></div>
+                    <div class="led-light"></div>
+                    <span  class="proces-label">Handoff</span>
+                    <span class="process-desc">Test, optimize, deploy, and get you live.</span>               
+                    <div class="process-content">
+                        <div class="process-step">Step // 04</div>
+                        <div class="process-name">Launch</div>
+                        </div>  
+                </article>
+
+            </div> 
+        </div>
+    </div>
+</section>
+
+<!-- DATA PROOF SECTION -->
+ <section class="data section-bg">
+    <div class="container data-container">
+          <div class="section-bracket one"></div>
+    <div class="section-bracket two"></div>
+    <div class="section-bracket three"></div>
+    <div class="section-bracket four"></div>
+
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">PROOF</span>
+                <h2 class="heading">Proof You Can See</h2>
+                <h3 class="subheading">Claims that are backed by real proof.</h3>
+            </div>
+        </div>
+
+        <div class="data-cards">
+            <div class="data-card">
+                <div class="data-texture"></div>
+                <span class="data-label">BACKGROUND // 01</span>
+                <div class="data-text">
+                    <h4 class="data-head">SaaS Experience</h4>
+                    <p class="data-desc">Four years working close to the founders in a SaaS startup.</p>
+                </div>
+                <div class="data-cta">
+                    <a href="https://service.works/" target="_blank" class="hero-btn-2">View ServiceWorks SaaS
+                <div class="btn-icon-wrapper">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-tip"></div>
+                </div>
+                    </a>
+                    <span class="data-badge">Where the SaaS experience comes from.</span>
+                </div>
+            </div>
+
+             <div class="data-card">
+                <div class="data-texture"></div>
+                <span class="data-label">PRODUCT // 02</span>
+                <div class="data-text">
+                    <h4 class="data-head">Product Site</h4>
+                    <p class="data-desc">The same visuals, workflows, and interactions from your product.</p>
+                </div>
+                <div class="data-cta">
+                    <a href="https://velocy.netlify.app/" target="_blank" class="hero-btn-2">View Velocy
+                <div class="btn-icon-wrapper">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-tip"></div>
+                </div>
+                    </a>
+                    <span class="data-badge">See how it all looks in action.</span>
+                </div>
+            </div>
+
+             <div class="data-card">
+                <div class="data-texture"></div>
+                <span class="data-label">PERFORMANCE // 03</span>
+                <div class="data-text">
+                    <h4 class="data-head">PageSpeed</h4>
+                    <p class="data-desc">100/100 scores across performance, SEO, and best practices.</p>
+                </div>
+                <div class="data-cta">
+                        <input type="checkbox" id="perf-toggle" class="expand-toggle"> 
+                         <label for="perf-toggle" class="expand-label  hero-btn-2">See How We Compare
+                <div class="btn-icon-wrapper">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-tip"></div>
+                </div>
+                </label> 
+                   <div class="expand-panel">
+                    <div class="inner-panel">
+                    <label for="perf-toggle" class="close-btn">×</label>
+                    <span class="data-you">RENDR &bull; Desktop: 100 &bull; Mobile: Sub-100</span>
+                    <span class="data-avg">Industry Avg &bull; Desktop: 59 &bull; Mobile: 37</span>
+                        <span class="data-row"><span class="data-co">Linear</span><span class="data-scores">Desktop: 40 &nbsp; Mobile: 28</span></span>
+                        <span class="data-row"><span class="data-co">Notion</span><span class="data-scores">Desktop: 68 &nbsp; Mobile: 41</span></span>
+                        <span class="data-row"><span class="data-co">Cursor</span><span class="data-scores">Desktop: 48 &nbsp; Mobile: 37</span></span>
+                        <span class="data-row"><span class="data-co">Stripe</span><span class="data-scores">Desktop: 62 &nbsp; Mobile: 44</span></span>
+                        <span class="data-row"><span class="data-co">Webflow</span><span class="data-scores">Desktop: 52 &nbsp; Mobile: 28</span></span>
+                        <span class="data-row"><span class="data-co">Anthropic</span><span class="data-scores">Desktop: 86 &nbsp; Mobile: 59</span></span>
+                        <span class="data-row"><span class="data-co">Nvidia</span><span class="data-scores">Desktop: 72 &nbsp; Mobile: 55</span></span>
+                        <span class="data-row"><span class="data-co">Palantir</span><span class="data-scores">Desktop: 75 &nbsp; Mobile: 40</span></span>
+                        <span class="data-row"><span class="data-co">Zoom</span><span class="data-scores">Desktop: 66 &nbsp; Mobile: 29</span></span>
+                        <span class="data-row"><span class="data-co">Shopify</span><span class="data-scores">Desktop: 71 &nbsp;  Mobile: 51</span></span>
+                        <span class="data-row"><span class="data-co">Robinhood</span><span class="data-scores">Desktop: 39 &nbsp; Mobile: 34</span></span>
+                        <span class="data-row"><span class="data-co">Hubspot</span><span class="data-scores">Desktop: 59 &nbsp; Mobile: 62</span></span>
+                        <span class="data-row"><span class="data-co">Mailchimp</span><span class="data-scores">Desktop: 58 &nbsp; Mobile: 27</span></span>
+                        <span class="data-row"><span class="data-co">Clickup</span><span class="data-scores">Desktop: 37 &nbsp; Mobile: 23</span></span>
+                        <span class="data-row"><span class="data-co">Eleven Labs</span><span class="data-scores">Desktop: 64 &nbsp; Mobile: 36</span></span>
+                        <span class="data-row"><span class="data-co">Polymarket</span><span class="data-scores">Desktop: 71 &nbsp; Mobile: 26</span></span>
+                        <span class="data-row"><span class="data-co">Figma</span><span class="data-scores">Desktop: 50 &nbsp; Mobile: 38</span></span>
+                        <span class="data-row"><span class="data-co">Typeform</span><span class="data-scores">Desktop: 58 &nbsp; Mobile: 44</span></span>
+                        <span class="data-row"><span class="data-co">GitHub</span><span class="data-scores">Desktop: 59 &nbsp; Mobile: 29</span></span>
+                        <span class="data-row"><span class="data-co">Plaid</span><span class="data-scores">Desktop: 44 &nbsp; Mobile: 28</span></span>
+                    </div>
+                    </div> 
+        
+                    <span class="data-badge">We tested our PageSpeed vs 20 of the top SaaS companies.</span>
+                </div>
+            </div>
+
+             <div class="data-card">
+                <div class="data-texture"></div>
+                <span class="data-label">WORKFLOWS // 04</span>
+                <div class="data-text">
+                    <h4 class="data-head">LEAD RESPONSE</h4>
+                    <p class="data-desc">Leads get reply in seconds. AI reads, sets priority, & pings you.</p>
+                </div>
+
+                 <div class="data-cta">
+                    <a href="https://www.loom.com/share/4a988f4ef1ee4b8abe8b585c606dff44" target="_blank" class="hero-btn-2">Watch the Demo
+                <div class="btn-icon-wrapper">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-tip"></div>
+                </div>
+                    </a>
+                    <div style="margin-top: 1.6rem;">
+                        <a href="https://rendrr.netlify.app/articles/introducing-automations" target="_blank" class="hero-btn-2">
+                    <span class="data-badge" style="margin-top: 0;">See Other Workflows</span>
+                     <div class="btn-icon-wrapper" style="transform: scale(.85);width: 1.5rem;">
+                    <div class="arrow-line" style="color: #fff;"></div>
+                    <div class="arrow-tip" style="color: #fff;"></div>
+                </div>
+                        </a>
+                    </div>
+                </div>
+             
+            </div>
+        </div>
+    </div>
+ </section>
+
+<!-- PRICING -->
+<section class="pricing section-bg" id="pricing">
+        <div class="section-bracket one"></div>
+    <div class="section-bracket two"></div>
+    <div class="section-bracket three"></div>
+    <div class="section-bracket four"></div>
+    <div class="container">
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">PRICING</span>
+                <h2 class="heading">What's Included</h2>
+                <h3 class="subheading">Everything needed to turn leads into paying customers.</h3>
+            </div>
+        </div>
+
+        <div class="final-card">
+            <div class="texture" style="opacity: .4;"></div>
+            <div class="final-content">
+                <h4 class="final-title">Core Offer</h4>
+                <p class="final-subtitle">Branding, site, and workflows included.</p>
+
+                <div class="final-price-wrap">
+                    <div class="final-price">$7,000</div>
+                </div>
+                <span class="objection">&bull; One-time payment. No contracts. &bull;</span>
+
+                <div class="final-features">
+                    <div class="final-feature">Hand-coded website with no templates.</div>
+                    <div class="final-feature">100/100 PageSpeed scores</div>
+                    <div class="final-feature">Multi-page website</div>
+                    <div class="final-feature">Visuals and interactions that match your product</div>
+                    <div class="final-feature">Pages structured around one action</div>
+                    <div class="final-feature">Full ownership of files & code</div>
+                    <div class="final-feature">Branding (logo, colors, type, messaging)</div>
+                    <div class="final-feature">Lead capture</div>
+                    <div class="final-feature">Workflows for leads, trials, activation, and churn</div>
+                    <div class="final-feature">Launch and deployment included</div>
+                </div>
+
+                <a class="final-cta" id="cta" href="#form">
+                    <span class="cta-link-bg"></span>
+                    <span class="cta-link-text">Get More Customers</span>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+ <section class="cta section-bg" id="cta">
+    <div class="container">
+        <div class="headings-container">
+            <div class="headings">
+                <span class="label">START HERE</span>
+                <h2 class="heading">Tell Me About Your SaaS</h2>
+            </div>
+        </div>
+
+        <div class="form-container" id="form" >
+            <form class="glow-form" action="https://formspree.io/f/mwpakylq" method="POST" id="my-form">
+
+                <div class="form-group">
+                    <label class="form-label" for="name4">Name</label>
+                    <div class="input-wrapper">
+                        <input class="form-input" type="text" id="name4" placeholder="Your name" required name="name">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="email4">Email</label>
+                    <div class="input-wrapper">
+                        <input class="form-input" type="email" id="email4" placeholder="your@email.com" required name="email">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="message">Details</label>
+                    <div class="input-wrapper">
+                        <textarea class="form-input" id="message" name="message" placeholder="Leave any details here" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <button class="form-submit" type="submit">
+                    <span class="bg"></span>
+                    <div class="text-window">
+                    <span class="text" data-hover="READY?🗸">Send Message</span>
+                    </div>
+                </button>
+                <div id="form-status">
+                    <span id="formstatus-text">Received. We'll Reach Out Shortly.&nbsp;&nbsp;   ✓</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+ <footer class="footer section-bg">
+    <div class="container">
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <a href="#" class="logo">RENDR</a>
+                </div>
+                <p class="footer-tagline">Precision in Every Pixel.</p>
+            </div>
+
+            <nav class="footer-links">
+                <a href="#work">Work</a>
+                <div class="slide-divider"></div>
+                <a href="#services">Services</a>
+                <div class="slide-divider"></div>
+                <a href="#pricing">Pricing</a>
+                <div class="slide-divider"></div>
+                <a href="#cta">Contact</a>
+            </nav>       
+
+            <p class="footer-copy">© 2026 Rendr. All rights reserved.</p>
+
+        </div>
+    </div>
+</footer>
+
+<script defer src="script.js"></script>
+</body>
+</html>
